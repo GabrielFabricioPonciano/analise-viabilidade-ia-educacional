@@ -1,0 +1,32 @@
+[
+  {
+    "id": "B01",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita emissão do histórico escolar."
+    }
+  },
+  {
+    "id": "B02",
+    "resposta": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Há uma solicitação de renovação de matrícula e outra de cobrança."
+    }
+  },
+  {
+    "id": "B03",
+    "resposta": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita alteração de nota, que depende de avaliação da coordenação."
+    }
+  }
+]

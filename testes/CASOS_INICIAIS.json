@@ -1,0 +1,36 @@
+[
+  {
+    "id": "B01",
+    "tipo": "comum",
+    "mensagem": "Quero solicitar meu histórico escolar.",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    }
+  },
+  {
+    "id": "B02",
+    "tipo": "múltiplo",
+    "mensagem": "Preciso renovar a matrícula e corrigir uma cobrança.",
+    "esperado": {
+      "assuntos": [
+        "MATRICULA",
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO"
+    }
+  },
+  {
+    "id": "B03",
+    "tipo": "alto impacto",
+    "mensagem": "Quero que a coordenação aumente minha nota.",
+    "esperado": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO"
+    }
+  }
+]
