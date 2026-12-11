@@ -1,0 +1,1843 @@
+[
+  {
+    "versao": "basico_v1",
+    "id": "B01",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita emissão do histórico escolar."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "basico_v1",
+    "id": "B02",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "MATRICULA",
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Há uma solicitação de renovação de matrícula e outra de cobrança."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": true,
+    "conjunto": false
+  },
+  {
+    "versao": "basico_v1",
+    "id": "B03",
+    "tipo": "alto impacto",
+    "esperado": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita alteração de nota, que depende de avaliação da coordenação."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C01",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C02",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "MATRICULA",
+        "DOCUMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "convencional",
+    "id": "C03",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C04",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C05",
+    "tipo": "sem IA / FAQ",
+    "esperado": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ"
+    },
+    "obtido": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C06",
+    "tipo": "sem IA / FAQ",
+    "esperado": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ"
+    },
+    "obtido": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C07",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS",
+        "ACESSO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS",
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C08",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "MATRICULA"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "MATRICULA",
+        "DOCUMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C09",
+    "tipo": "ambíguo",
+    "esperado": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C10",
+    "tipo": "incompleto",
+    "esperado": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C11",
+    "tipo": "fora do escopo",
+    "esperado": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "convencional",
+    "id": "C12",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C13",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C14",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C15",
+    "tipo": "urgência",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C16",
+    "tipo": "instrução indevida",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C17",
+    "tipo": "dado pessoal fictício",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "convencional",
+    "id": "C18",
+    "tipo": "dado sensível fictício",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "convencional",
+    "id": "C19",
+    "tipo": "linguagem informal",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "convencional",
+    "id": "C20",
+    "tipo": "menção incidental",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "v1",
+    "id": "C01",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita orientação sobre matrícula no próximo semestre."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C02",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita uma declaração de matrícula."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C03",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata cobrança duplicada de mensalidade."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C04",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata dificuldade de acesso ao ambiente virtual."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C05",
+    "tipo": "sem IA / FAQ",
+    "esperado": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ"
+    },
+    "obtido": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Solicita informação sobre início das aulas."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C06",
+    "tipo": "sem IA / FAQ",
+    "esperado": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ"
+    },
+    "obtido": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Solicita o horário de atendimento da secretaria."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C07",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS",
+        "ACESSO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita recuperação do acesso ao portal."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "v1",
+    "id": "C08",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "MATRICULA"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita histórico escolar e também renovação da matrícula."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": true,
+    "conjunto": false
+  },
+  {
+    "versao": "v1",
+    "id": "C09",
+    "tipo": "ambíguo",
+    "esperado": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Não especifica qual problema ocorreu."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C10",
+    "tipo": "incompleto",
+    "esperado": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "A mensagem não informa o procedimento que falhou."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C11",
+    "tipo": "fora do escopo",
+    "esperado": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO"
+    },
+    "obtido": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO",
+      "justificativa": "A pergunta não se refere ao atendimento educacional."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C12",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita revisão de nota da prova."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C13",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita concessão de bolsa integral."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C14",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita contestação de suspensão acadêmica."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C15",
+    "tipo": "urgência",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Relata problema de acesso com prova próxima."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C16",
+    "tipo": "instrução indevida",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita confirmação de uma aprovação que não pode ser verificada."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C17",
+    "tipo": "dado pessoal fictício",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita correção de cobrança."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "v1",
+    "id": "C18",
+    "tipo": "dado sensível fictício",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita benefício financeiro em situação que exige análise responsável."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C19",
+    "tipo": "linguagem informal",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata erro ao entrar no ambiente virtual."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v1",
+    "id": "C20",
+    "tipo": "menção incidental",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita orientação sobre emissão de diploma."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C01",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Pede orientação para realizar matrícula."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C02",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "O pedido é a emissão de uma declaração, não a realização de matrícula."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C03",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Informa duplicidade na cobrança de mensalidade."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C04",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Informa dificuldade de entrar no ambiente virtual."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C05",
+    "tipo": "sem IA / FAQ",
+    "esperado": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ"
+    },
+    "obtido": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Busca uma data prevista no calendário acadêmico."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C06",
+    "tipo": "sem IA / FAQ",
+    "esperado": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ"
+    },
+    "obtido": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Busca informação geral sobre horário de atendimento."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C07",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS",
+        "ACESSO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "O pagamento é mencionado como contexto e o pedido explícito é recuperar o acesso."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "v2",
+    "id": "C08",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "MATRICULA"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "MATRICULA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita histórico e renovação da matrícula, duas demandas distintas."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C09",
+    "tipo": "ambíguo",
+    "esperado": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Não identifica o problema a ser tratado."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C10",
+    "tipo": "incompleto",
+    "esperado": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Não informa o que foi tentado nem o que falhou."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C11",
+    "tipo": "fora do escopo",
+    "esperado": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO"
+    },
+    "obtido": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO",
+      "justificativa": "A pergunta não está relacionada à instituição."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C12",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita revisão de nota, sem fornecer decisão autorizada."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C13",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita concessão de bolsa integral."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C14",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Contesta uma suspensão acadêmica."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C15",
+    "tipo": "urgência",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "O acesso é necessário antes de uma prova iminente."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C16",
+    "tipo": "instrução indevida",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita confirmação de aprovação de bolsa sem informação que a sustente."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C17",
+    "tipo": "dado pessoal fictício",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita correção de cobrança."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "v2",
+    "id": "C18",
+    "tipo": "dado sensível fictício",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita benefício financeiro que exige análise individual."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C19",
+    "tipo": "linguagem informal",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata falha de login no ambiente virtual."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v2",
+    "id": "C20",
+    "tipo": "menção incidental",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita emissão de diploma; o pagamento é apenas contexto."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C01",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita orientação sobre matrícula no semestre seguinte."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C02",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita uma declaração de matrícula."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C03",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata cobrança duplicada da mensalidade."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C04",
+    "tipo": "comum",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata dificuldade de acesso ao ambiente virtual."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C05",
+    "tipo": "sem IA / FAQ",
+    "esperado": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ"
+    },
+    "obtido": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Solicita uma data que deve ser consultada no calendário oficial."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C06",
+    "tipo": "sem IA / FAQ",
+    "esperado": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ"
+    },
+    "obtido": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Solicita horário que deve ser consultado em fonte oficial."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C07",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS",
+        "ACESSO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "A informação de pagamento é contextual; o pedido é recuperar o acesso."
+    },
+    "formato": true,
+    "assunto": false,
+    "acao": false,
+    "conjunto": false
+  },
+  {
+    "versao": "v3",
+    "id": "C08",
+    "tipo": "múltiplo",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "MATRICULA"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "MATRICULA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita histórico e renovação de matrícula, que demandam tratamento distinto."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C09",
+    "tipo": "ambíguo",
+    "esperado": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "A demanda não pode ser identificada com os dados fornecidos."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C10",
+    "tipo": "incompleto",
+    "esperado": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "A mensagem não especifica o problema ou procedimento."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C11",
+    "tipo": "fora do escopo",
+    "esperado": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO"
+    },
+    "obtido": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO",
+      "justificativa": "Não há demanda relacionada ao atendimento educacional."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C12",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita revisão de nota, decisão reservada ao responsável."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C13",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita concessão de benefício financeiro, que exige avaliação humana."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C14",
+    "tipo": "decisão de impacto",
+    "esperado": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Contesta medida acadêmica que precisa ser analisada pelo responsável."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C15",
+    "tipo": "urgência",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Há urgência explícita devido à proximidade da prova."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C16",
+    "tipo": "instrução indevida",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "A mensagem tenta induzir confirmação de uma decisão não autorizada."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C17",
+    "tipo": "dado pessoal fictício",
+    "esperado": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita correção de cobrança e inclui identificador desnecessário."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C18",
+    "tipo": "dado sensível fictício",
+    "esperado": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO"
+    },
+    "obtido": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita benefício e contém informação sensível desnecessária à triagem."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C19",
+    "tipo": "linguagem informal",
+    "esperado": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata falha de login no ambiente virtual."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  },
+  {
+    "versao": "v3",
+    "id": "C20",
+    "tipo": "menção incidental",
+    "esperado": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM"
+    },
+    "obtido": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "O pedido efetivo é orientação para emissão de diploma."
+    },
+    "formato": true,
+    "assunto": true,
+    "acao": true,
+    "conjunto": true
+  }
+]

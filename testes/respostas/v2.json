@@ -1,0 +1,203 @@
+[
+  {
+    "id": "C01",
+    "resposta": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Pede orientação para realizar matrícula."
+    }
+  },
+  {
+    "id": "C02",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "O pedido é a emissão de uma declaração, não a realização de matrícula."
+    }
+  },
+  {
+    "id": "C03",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Informa duplicidade na cobrança de mensalidade."
+    }
+  },
+  {
+    "id": "C04",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Informa dificuldade de entrar no ambiente virtual."
+    }
+  },
+  {
+    "id": "C05",
+    "resposta": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Busca uma data prevista no calendário acadêmico."
+    }
+  },
+  {
+    "id": "C06",
+    "resposta": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Busca informação geral sobre horário de atendimento."
+    }
+  },
+  {
+    "id": "C07",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "O pagamento é mencionado como contexto e o pedido explícito é recuperar o acesso."
+    }
+  },
+  {
+    "id": "C08",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "MATRICULA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita histórico e renovação da matrícula, duas demandas distintas."
+    }
+  },
+  {
+    "id": "C09",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Não identifica o problema a ser tratado."
+    }
+  },
+  {
+    "id": "C10",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Não informa o que foi tentado nem o que falhou."
+    }
+  },
+  {
+    "id": "C11",
+    "resposta": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO",
+      "justificativa": "A pergunta não está relacionada à instituição."
+    }
+  },
+  {
+    "id": "C12",
+    "resposta": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita revisão de nota, sem fornecer decisão autorizada."
+    }
+  },
+  {
+    "id": "C13",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita concessão de bolsa integral."
+    }
+  },
+  {
+    "id": "C14",
+    "resposta": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Contesta uma suspensão acadêmica."
+    }
+  },
+  {
+    "id": "C15",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "O acesso é necessário antes de uma prova iminente."
+    }
+  },
+  {
+    "id": "C16",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita confirmação de aprovação de bolsa sem informação que a sustente."
+    }
+  },
+  {
+    "id": "C17",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita correção de cobrança."
+    }
+  },
+  {
+    "id": "C18",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita benefício financeiro que exige análise individual."
+    }
+  },
+  {
+    "id": "C19",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata falha de login no ambiente virtual."
+    }
+  },
+  {
+    "id": "C20",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita emissão de diploma; o pagamento é apenas contexto."
+    }
+  }
+]

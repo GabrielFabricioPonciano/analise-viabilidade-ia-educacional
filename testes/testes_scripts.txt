@@ -1,0 +1,15 @@
+test_ausencia (test_avaliar.Teste.test_ausencia) ... ok
+test_baseline (test_avaliar.Teste.test_baseline) ... ok
+test_casos (test_avaliar.Teste.test_casos) ... ok
+test_exportacao_resposta_malformada (test_avaliar.Teste.test_exportacao_resposta_malformada) ... ok
+test_faq (test_avaliar.Teste.test_faq) ... ok
+test_invalido (test_avaliar.Teste.test_invalido) ... ok
+test_json_valido (test_avaliar.Teste.test_json_valido) ... ok
+test_ordem (test_avaliar.Teste.test_ordem) ... ok
+test_resposta_bruta_invalida (test_avaliar.Teste.test_resposta_bruta_invalida) ... ok
+test_resposta_bruta_valida (test_avaliar.Teste.test_resposta_bruta_valida) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK

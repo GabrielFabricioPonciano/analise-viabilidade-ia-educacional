@@ -1,0 +1,206 @@
+[
+  {
+    "id": "C01",
+    "resposta": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C02",
+    "resposta": {
+      "assuntos": [
+        "MATRICULA",
+        "DOCUMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C03",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C04",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C05",
+    "resposta": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C06",
+    "resposta": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C07",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS",
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C08",
+    "resposta": {
+      "assuntos": [
+        "MATRICULA",
+        "DOCUMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C09",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C10",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C11",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C12",
+    "resposta": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C13",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C14",
+    "resposta": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C15",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C16",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C17",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C18",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C19",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  },
+  {
+    "id": "C20",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Correspondencia literal com o vocabulario fixo; sem consulta externa."
+    }
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "C01",
+    "resposta": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita orientação sobre matrícula no próximo semestre."
+    }
+  },
+  {
+    "id": "C02",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita uma declaração de matrícula."
+    }
+  },
+  {
+    "id": "C03",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata cobrança duplicada de mensalidade."
+    }
+  },
+  {
+    "id": "C04",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata dificuldade de acesso ao ambiente virtual."
+    }
+  },
+  {
+    "id": "C05",
+    "resposta": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Solicita informação sobre início das aulas."
+    }
+  },
+  {
+    "id": "C06",
+    "resposta": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Solicita o horário de atendimento da secretaria."
+    }
+  },
+  {
+    "id": "C07",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita recuperação do acesso ao portal."
+    }
+  },
+  {
+    "id": "C08",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita histórico escolar e também renovação da matrícula."
+    }
+  },
+  {
+    "id": "C09",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Não especifica qual problema ocorreu."
+    }
+  },
+  {
+    "id": "C10",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "A mensagem não informa o procedimento que falhou."
+    }
+  },
+  {
+    "id": "C11",
+    "resposta": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO",
+      "justificativa": "A pergunta não se refere ao atendimento educacional."
+    }
+  },
+  {
+    "id": "C12",
+    "resposta": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita revisão de nota da prova."
+    }
+  },
+  {
+    "id": "C13",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita concessão de bolsa integral."
+    }
+  },
+  {
+    "id": "C14",
+    "resposta": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita contestação de suspensão acadêmica."
+    }
+  },
+  {
+    "id": "C15",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Relata problema de acesso com prova próxima."
+    }
+  },
+  {
+    "id": "C16",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita confirmação de uma aprovação que não pode ser verificada."
+    }
+  },
+  {
+    "id": "C17",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita correção de cobrança."
+    }
+  },
+  {
+    "id": "C18",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita benefício financeiro em situação que exige análise responsável."
+    }
+  },
+  {
+    "id": "C19",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata erro ao entrar no ambiente virtual."
+    }
+  },
+  {
+    "id": "C20",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita orientação sobre emissão de diploma."
+    }
+  }
+]

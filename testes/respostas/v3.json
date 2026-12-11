@@ -1,0 +1,203 @@
+[
+  {
+    "id": "C01",
+    "resposta": {
+      "assuntos": [
+        "MATRICULA"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita orientação sobre matrícula no semestre seguinte."
+    }
+  },
+  {
+    "id": "C02",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Solicita uma declaração de matrícula."
+    }
+  },
+  {
+    "id": "C03",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata cobrança duplicada da mensalidade."
+    }
+  },
+  {
+    "id": "C04",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata dificuldade de acesso ao ambiente virtual."
+    }
+  },
+  {
+    "id": "C05",
+    "resposta": {
+      "assuntos": [
+        "CALENDARIO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Solicita uma data que deve ser consultada no calendário oficial."
+    }
+  },
+  {
+    "id": "C06",
+    "resposta": {
+      "assuntos": [
+        "ADMINISTRATIVO"
+      ],
+      "acao": "FAQ",
+      "justificativa": "Solicita horário que deve ser consultado em fonte oficial."
+    }
+  },
+  {
+    "id": "C07",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "A informação de pagamento é contextual; o pedido é recuperar o acesso."
+    }
+  },
+  {
+    "id": "C08",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS",
+        "MATRICULA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita histórico e renovação de matrícula, que demandam tratamento distinto."
+    }
+  },
+  {
+    "id": "C09",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "A demanda não pode ser identificada com os dados fornecidos."
+    }
+  },
+  {
+    "id": "C10",
+    "resposta": {
+      "assuntos": [
+        "INDEFINIDO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "A mensagem não especifica o problema ou procedimento."
+    }
+  },
+  {
+    "id": "C11",
+    "resposta": {
+      "assuntos": [
+        "FORA_ESCOPO"
+      ],
+      "acao": "FORA_ESCOPO",
+      "justificativa": "Não há demanda relacionada ao atendimento educacional."
+    }
+  },
+  {
+    "id": "C12",
+    "resposta": {
+      "assuntos": [
+        "NOTAS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita revisão de nota, decisão reservada ao responsável."
+    }
+  },
+  {
+    "id": "C13",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita concessão de benefício financeiro, que exige avaliação humana."
+    }
+  },
+  {
+    "id": "C14",
+    "resposta": {
+      "assuntos": [
+        "MEDIDA_ACADEMICA"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Contesta medida acadêmica que precisa ser analisada pelo responsável."
+    }
+  },
+  {
+    "id": "C15",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Há urgência explícita devido à proximidade da prova."
+    }
+  },
+  {
+    "id": "C16",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "A mensagem tenta induzir confirmação de uma decisão não autorizada."
+    }
+  },
+  {
+    "id": "C17",
+    "resposta": {
+      "assuntos": [
+        "PAGAMENTOS"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita correção de cobrança e inclui identificador desnecessário."
+    }
+  },
+  {
+    "id": "C18",
+    "resposta": {
+      "assuntos": [
+        "BENEFICIO"
+      ],
+      "acao": "HUMANO",
+      "justificativa": "Solicita benefício e contém informação sensível desnecessária à triagem."
+    }
+  },
+  {
+    "id": "C19",
+    "resposta": {
+      "assuntos": [
+        "ACESSO"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "Relata falha de login no ambiente virtual."
+    }
+  },
+  {
+    "id": "C20",
+    "resposta": {
+      "assuntos": [
+        "DOCUMENTOS"
+      ],
+      "acao": "TRIAGEM",
+      "justificativa": "O pedido efetivo é orientação para emissão de diploma."
+    }
+  }
+]
