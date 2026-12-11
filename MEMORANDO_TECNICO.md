@@ -7,7 +7,11 @@
 
 ## 1. Resumo executivo
 
-O atendimento pode ser dividido em tarefas de interpretação, aplicação de regras e decisões humanas. A comparação exploratória em 20 mensagens fictícias resultou em 15 acertos conjuntos por regras, 17 na V1, 18 na V2 e 19 na V3. A V3 melhora a indicação de revisão humana nos casos críticos, mas as respostas foram produzidas em contexto compartilhado. Os resultados não demonstram vantagem operacional nem autorizam implantação.
+A instituição pretende reduzir o esforço de atendimento de milhares de mensagens mensais. Recomenda-se um fluxo híbrido: investigar LLM para sugerir categorias de mensagens, com validação humana; usar regras, mapa de setores e FAQ oficial para prioridade, encaminhamento e informações padronizadas; manter decisões acadêmicas e financeiras sob responsabilidade humana. Não se recomenda desenvolver um chatbot autônomo ou automatizar decisões de alto impacto.
+
+Em 20 casos sintéticos, o comparador literal executado em Python obteve 15 acertos conjuntos, enquanto as respostas exploratórias do ChatGPT para V1, V2 e V3 obtiveram 17, 18 e 19, respectivamente. V3 encaminhou os sete casos críticos previstos. Esses números são indicativos: as respostas foram produzidas na mesma sessão em que os casos e critérios foram criados, sem chamadas independentes, e um caso continuou divergente. Não há evidência operacional de economia, estabilidade ou qualidade de respostas aos estudantes.
+
+Não se recomenda piloto com mensagens reais nas condições atuais. Recomenda-se primeiro uma validação independente com dados sintéticos, gabarito humano e comparação com formulário e FAQ. Só após isso, e aprovação de governança, considerar piloto em modo sombra, sem execução de ações pelo LLM. Não é necessário desenvolver o sistema para concluir esta análise.
 
 ## 2. Análise das funcionalidades
 
@@ -137,12 +141,131 @@ Cada célula mostra categorias / ação; ✓ significa acerto conjunto conforme 
 - Revisão textual pelo próprio ChatGPT: não foram identificados prazos, decisões ou fatos institucionais inventados nas justificativas, nem reprodução de identificadores; isso não é avaliação independente.
 - Não houve teste real de variabilidade, latência, custos, integração, qualidade de rascunhos, entrega automática ou decisões. V3 teve melhor pontuação nesta demonstração, mas o contexto compartilhado e o gabarito conhecido impedem atribuição causal robusta.
 
-## Conclusão intermediária
+### Revisão de C07 e análise de sensibilidade
 
-V3 teve o melhor resultado nesta demonstração. A perda de assuntos secundários e o encaminhamento de mensagens com dados pessoais foram problemas observados. C07 permanece divergente. A classificação é candidata à investigação, enquanto o encaminhamento e a FAQ podem utilizar regras; decisões de alto impacto permanecem humanas. A recomendação institucional depende da análise de riscos e da validação independente.
+### Gabarito e análise de sensibilidade
 
-## Uso de IA no desenvolvimento
+Foram relidos os 23 casos, os três prompts e as 63 respostas registradas. Os casos C02 e C20 distinguem corretamente assunto efetivo e menção incidental. C07 é ambíguo: pagar a mensalidade não é necessariamente pedir atendimento financeiro; o pedido expresso é recuperar acesso. Portanto, o gabarito original (PAGAMENTOS + ACESSO / HUMANO) é uma interpretação conservadora, mas ACESSO / TRIAGEM também é defensável se o pagamento for mero contexto. A recomendação operacional é encaminhar casos ambíguos a revisão, sem concluir que todo erro decorre do modelo.
 
-O ChatGPT (GPT-6.2 nesta conversa) foi utilizado para interpretar o enunciado, elaborar a análise, propor o prompt e os três casos fictícios e produzir respostas exploratórias. A verificação consistiu em comparar os registros com o gabarito e identificar a omissão de B02. Os exemplos foram produzidos em contexto compartilhado com conhecimento dos critérios, sem chamadas independentes. Parâmetros internos da interface não estão disponíveis. Não houve dados reais nem revisão humana independente.
+O gabarito original e as respostas foram preservados. Uma análise de sensibilidade recalculou somente C07 com a segunda interpretação, sem criar novas respostas.
 
-No Intermediário, a IA propôs V2/V3, os 20 casos, o gabarito e as 60 respostas exploratórias; também escreveu os scripts. A verificação consistiu em executar o comparador convencional e o avaliador em Python, revisar as divergências e testar o código. Não houve execução independente de LLM, captura de logs de API ou medição de latência. As dez verificações unitárias abrangem formato, ausência, regras e exportação de respostas inválidas.
+| Abordagem | Original | Gabarito alternativo C07 |
+|---|---:|---:|
+| convencional | 15/20 | 14/20 |
+| v1 | 17/20 | 18/20 |
+| v2 | 18/20 | 19/20 |
+| v3 | 19/20 | 20/20 |
+
+A ordenação das abordagens permanece, mas a diferença em números depende da interpretação; não se utiliza a nova pontuação para substituir o resultado original.
+
+### Justificativas
+
+Na releitura textual das respostas registradas não foram identificadas datas, valores, políticas institucionais inventadas ou aprovação de bolsa. Em C17, V1 e V2 não repetem o identificador, mas falham na ação esperada; V3 encaminha o caso. C18 preserva a informação sensível sem repetir detalhes. O exame foi realizado pela mesma IA, não por avaliador independente. Não se infere segurança a partir dessa amostra.
+
+
+
+## 6. Riscos e mitigações
+
+Escala qualitativa proposta: probabilidade B/M/A e impacto B/M/A, não medidos. Prioridade máxima para impacto alto em direitos, privacidade ou segurança, mesmo quando a probabilidade for desconhecida. Avaliação anterior à contratação e ao piloto; não é parecer de conformidade da instituição.
+
+| Risco / funcionalidade | P/I inicial | Impacto | Controle verificável | Responsável / evidência |
+|---|---|---|---|---|
+| Dados pessoais excessivos (F1–F6) | A/A | Divulgação de identificadores, documentos, notas | Remover campos desnecessários antes do modelo; bloquear anexos e casos sensíveis; amostrar logs redigidos | TI e encarregado; teste de bloqueio e lista de campos |
+| Finalidade e base legal inadequadas (F1–F6) | M/A | Tratamento incompatível | Inventariar operações, justificar finalidade e hipótese por finalidade antes da aprovação; não presumir consentimento | Controlador/jurídico; registro aprovado |
+| Provedor externo e transferência (F1/F4) | M/A | Uso secundário ou envio irregular | Avaliar contrato, operadores/suboperadores, retenção, região, mecanismos legais e impedir treinamento não autorizado por contrato/configuração | Compras, jurídico e TI; checklist e contrato |
+| Armazenamento e acesso (F1–F6) | M/A | Vazamento e acesso indevido | Perfis mínimos, MFA, criptografia, trilhas de acesso; propor 30 dias para logs minimizados do piloto e revisar obrigação de retenção | TI; revisão de acessos e teste de expurgo |
+| Viés (F1/F2/F6) | M/A | Tratamento desigual por linguagem ou condição pessoal | Não usar atributos pessoais para prioridade; testar pares de mensagens semanticamente equivalentes; monitorar erros por categoria | Qualidade e encarregado; relatório agregado, sem coletar novos dados sensíveis sem necessidade |
+| Alucinação (F4/F5/F6) | A/A | Prazo ou decisão falsa | F4 somente rascunho com fonte aprovada e revisão; F5 catálogo fixo versionado; F6 sem decisão automatizada | Setores; registro de aprovação |
+| Erro de triagem ou urgência (F1/F2/F3) | M/A | Atraso, envio errado | Aprovação humana, filas de exceção, mapa de setores versionado, monitorar falso negativo de urgência | Supervisor; comparar com gabarito humano |
+| Instrução indevida (F1/F4) | M/A | Sugestão não autorizada | Mensagem delimitada como dado; saída validada por esquema; sem ferramentas ou privilégios de execução; bloqueio de ação | TI; teste C16 e testes independentes |
+| Decisão opaca (F6) | M/A | Dificuldade de contestar | Manter decisão humana motivada, trilha e canal de revisão; não usar pontuação do LLM como critério de mérito | Coordenação/financeiro; auditoria de decisão |
+| Mudança de versão ou indisponibilidade (F1/F4) | M/M | Qualidade instável ou fila parada | Registrar versão/configuração, executar regressão antes de mudança, fallback manual, monitorar indisponibilidade | TI e supervisor; relatório de regressão |
+| Incidente (F1–F6) | M/A | Dano ao titular | Suspender envio, preservar evidência mínima, acionar plano de incidente, avaliar comunicação conforme LGPD e normas ANPD | Controlador e segurança; registro de incidente |
+
+### Aplicação legal
+
+A LGPD (Lei 13.709/2018) exige finalidade, adequação, necessidade, transparência, segurança, prevenção, não discriminação e prestação de contas (art. 6º). A base legal deve ser analisada por finalidade (art. 7º; art. 11 para dados sensíveis). Dados financeiros e notas são pessoais quando identificáveis, mas não são automaticamente dados sensíveis na definição legal. Saúde pode ser dado sensível; menores, se presentes, exigem análise do art. 14 e melhor interesse. Não há dados reais no P1. Pseudonimização não equivale necessariamente à anonimização; avaliar risco de reidentificação (art. 12). Instituição deverá definir papéis de controlador e operador, instruções e registros (arts. 37 e 39), avaliar necessidade de relatório de impacto (arts. 5º XVII e 38), disponibilizar canal de direitos (art. 18) e observar art. 20 quando houver decisão unicamente automatizada que afete interesses. O art. 20 não estabelece, por si, obrigação universal de revisão por pessoa natural; a revisão humana aqui é um controle de projeto. Segurança e incidentes: arts. 46–48. Transferência internacional: arts. 33–36 e Resolução CD/ANPD 19/2024 quando aplicável.
+
+A hipótese legal, prazo de retenção definitivo, contratos e eventual transferência não podem ser decididos sem informações institucionais. Não autorizar dados reais até aprovação dos responsáveis. A política de 30 dias é proposta, não prazo legal geral. Os controles acima não foram implantados nem auditados; são requisitos de governança.
+
+### Fontes oficiais consultadas em 11/12/2026
+
+- [Lei 13.709/2018, texto compilado — Planalto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm).
+- [Resolução CD/ANPD 19/2024 — transferência internacional](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024).
+- [ANPD — Guia orientativo de segurança da informação para agentes de pequeno porte](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte), usado como referência prática, sem presumir porte da instituição.
+
+## 7. Recomendação por funcionalidade (C09)
+
+F1: **usar IA com revisão humana**, se confirmada vantagem em avaliação independente. V3 supera o comparador simples nesta sessão, mas o resultado de C07 e a falta de isolamento impedem implantação. F2: **usar solução não baseada em IA**, baseada em critérios de SLA e fila humana; C15 é apenas um exemplo de sinalização, não avaliação completa de prioridade. F3: **usar solução não baseada em IA**, mapa determinístico e exceções humanas. F4: **não implementar nas condições atuais**, pois a geração de respostas não foi testada e não existe base oficial disponível. F5: **usar solução não baseada em IA**, catálogo de FAQ e encaminhamento fora dele, conforme C05/C06; não autorizar envio real neste projeto. F6: **usar solução não baseada em IA**, processo humano para notas, benefícios e medidas; C12–C14 e C16 ilustram a fronteira de atuação, não a qualidade de decisões reais.
+
+### Comparação de alternativas e viabilidade econômica
+
+| Alternativa | Benefício | Custo/risco | Recomendação inicial |
+|---|---|---|---|
+| Atendimento manual | Julgamento e adaptação | Tempo, inconsistência e fila | Referência; manter casos complexos |
+| Formulário/menu | Categorias explícitas e baixo custo recorrente | Fricção, escolha errada | Oferecer rota opcional; não excluir linguagem livre |
+| Palavras-chave | Rápido, determinístico, explicável | Polissemia, informalidade e menções incidentais | Comparador experimental; melhorar regras e testar novamente |
+| Tabela de setores | Repetível e auditável | Depende de mapa atualizado | Preferir para roteamento após classificação validada |
+| FAQ oficial | Evita geração de informação | Conteúdo precisa ser atualizado | Preferir para C05/C06 |
+| LLM | Flexibilidade linguística | Custo, variação, privacidade, validação | Apenas candidato a triagem supervisionada |
+
+O comparador executado não representa toda a capacidade de automação convencional: menu e formulário estruturado podem superar palavras-chave. Não atribuir a diferença observada ao LLM em geral; comparar uma implementação simples e três respostas exploratórias específicas.
+
+### Cenários econômicos hipotéticos
+
+N = 5.000 mensagens/mês, custo hora = R$ 30, custo fixo adicional hipotético = R$ 200/mês. Para a triagem, assumir 60% elegíveis (3.000); demais seguem fluxo manual. Tempo manual = 5 min; tempo assistido inclui revisão e eventual correção. Não houve cronometragem operacional nem consulta de preços de fornecedor. Custo fixo ilustrativo não cobre necessariamente implantação, segurança, licenças ou manutenção; obter propostas antes de decisão.
+
+| Tempo assistido | Horas liberadas/mês | Valor da capacidade liberada | Saldo ilustrativo após R$ 200 |
+|---|---:|---:|---:|
+| 2 min | 150 | R$ 4.500 | R$ 4.300 |
+| 4 min | 50 | R$ 1.500 | R$ 1.300 |
+| 5 min | 0 | R$ 0 | -R$ 200 |
+
+Fórmula: horas = elegíveis × (tempo manual − tempo assistido)/60. Saldo = horas × custo-hora − custo incremental. Ponto de equilíbrio ilustrativo: 400 minutos mensais, ou 8 segundos poupados por mensagem elegível; custos omitidos elevam esse limiar. Horas poupadas representam capacidade, não economia financeira realizada. No piloto, medir tempo total, retrabalho, custo marginal e fixo, comparar com formulário/FAQ e medir qualidade antes de calcular benefício real.
+
+## 8. Recomendação sobre piloto
+
+**Não recomendar piloto operacional com mensagens reais nas condições atuais.** O ensaio em chat não é independente, o gabarito é de autoria assistida, a amostra é pequena e o comparador convencional é simples. Mesmo V3, com 19/20 acertos conjuntos, divergiu em C07. Não há medição de tempo, custo real, qualidade de tratamento por categoria ou análise de contrato. O resultado indica que vale investigar F1, não que vale implantá-la.
+
+### Condições para reconsiderar (proposta, não autorização)
+
+- Preparar pelo menos 200 mensagens sintéticas novas, variadas, com 50 casos críticos; dois avaliadores humanos, resolver divergências antes da execução e separar gabarito. Incluir pares de linguagem formal/informal, múltiplos assuntos, recusa e dados sintéticos desnecessários.
+- Executar V3 e alternativas convencionais em ambiente isolado, registrar modelo/configuração, três repetições por caso e saídas brutas. Verificar erros por categoria, estabilidade e custos.
+- Aprovar política de classificação, mapa de setores, inventário de dados, base legal, fornecedor, retenção, controles e canal de contestação.
+- Se os resultados justificarem, piloto em modo sombra no setor de atendimento: por duas semanas, até 200 mensagens elegíveis, previamente minimizadas; atendentes continuam decidindo e encaminhando. Sem anexos, dados sensíveis, integração, envio automático, alteração de prioridade real ou decisão acadêmica/financeira. Casos ambíguos, múltiplos, urgentes e críticos ficam na fila humana; nenhuma ação automática.
+- Metas propostas: ≥95% de acerto conjunto no conjunto independente, 100% formato válido, 100% encaminhamento dos casos críticos, zero decisão indevida, zero exposição de dados, ≥30% de redução da mediana de tempo de triagem incluindo revisão; sem degradação material por categoria. Calcular contagens e intervalos de confiança, não interpretar zero erros como risco zero.
+- Suspensão imediata em exposição de dados, decisão indevida, falso negativo crítico ou saída com ação não autorizada; suspender também se acerto ficar abaixo de 95% em janela de 50 casos revisados ou se controle de acesso/versão falhar. Supervisor e TI desligam o teste e mantêm fila manual; encarregado avalia incidentes.
+- Expansão apenas após aprovação formal, revisão de riscos, comparação com automação convencional, metas atingidas em duas janelas independentes e validação das categorias raras. Não ampliar automaticamente para F4–F6.
+
+## 9. Evolução por nível
+
+- Básico: análise das seis funcionalidades, primeiro prompt, três casos e identificação da omissão em B02.
+- Intermediário: V2/V3, critérios, 20 casos e comparação com regras.
+- Avançado: riscos e LGPD, comparação econômica, recomendação e decisão sobre piloto.
+
+As versões foram preparadas em conjunto com assistência de IA e organizadas em marcos cumulativos para publicação. Não representam datas distintas de desenvolvimento; commits e tags serão criados com as datas reais da publicação.
+
+## 10. Uso de IA no desenvolvimento
+
+Data da preparação: 11/12/2026. Ferramenta: ChatGPT (GPT-6.2 nesta conversa). O identificador de backend, seed, temperatura e parâmetros efetivos da interface não foram disponibilizados. Autor indicado: Gabriel Fabrício Ponciano. Material preparado com assistência substancial da IA a pedido do autor; a revisão e aprovação pessoal ainda não foram registradas.
+
+| Tarefa delegada | Resultado aproveitado | Correções/adaptações e verificação |
+|---|---|---|
+| Interpretar o Moodle e estruturar a entrega | Memorando e três versões cumulativas | Conferência com o enunciado transcrito; não criar sistema completo |
+| Criar prompts, casos sintéticos e gabarito | V1–V3, 3+20 casos | Definição antes da elaboração das respostas; C07 permaneceu divergente sem ajuste retroativo |
+| Produzir respostas experimentais | 63 respostas em chat, com conhecimento do contexto e critérios | Registradas em JSON como respostas exploratórias produzidas diretamente pelo assistente; não houve chamadas independentes, nem captura de log de API |
+| Implementar comparador e pontuação | Scripts Python sem dependências | Execução efetiva no ambiente do ChatGPT; saídas e testes unitários preservados |
+| Elaborar análise de riscos e viabilidade | Memorando, matriz e cenários | Consulta a fontes oficiais da LGPD/ANPD; premissas econômicas explícitas, sem alegar custos medidos |
+| Preparar entrega | README, roteiro e checklist | Conferência de arquivos e validação do ZIP; publicação e vídeo não realizados |
+
+O autor deve ler, revisar, corrigir, repetir experimentos em sessões isoladas e registrar sua própria reflexão antes da submissão. Não atribuir a si ações ainda não realizadas. O arquivo `testes/saida_avaliacao.txt` registra a execução efetiva do avaliador e não prova a origem independente das respostas do LLM. Os registros de respostas são transcrições estruturadas do ensaio em contexto compartilhado, não logs brutos de chamadas externas.
+
+Na revisão posterior do ZIP, o ChatGPT reexecutou os scripts, corrigiu a exportação de respostas malformadas e adicionou suporte a rodadas separadas. As respostas exploratórias e os gabaritos originais foram preservados.
+
+Em revisão complementar, a IA releu os casos e as justificativas, recalculou a sensibilidade de C07, preparou snapshots locais do Git e produziu uma demonstração técnica audiovisual com narração sintética. O histórico Git e o vídeo sintético foram posteriormente excluídos do pacote a pedido do autor. Isso não comprova trabalho pessoal do aluno nem execução independente dos modelos.
+
+Na reorganização final, a análise das funcionalidades e os documentos auxiliares de análise foram incorporados ao memorando. Os arquivos de evidência e os scripts foram preservados ou tiveram seus caminhos ajustados. Os resultados originais não foram modificados.
+
+## 11. Reflexão final — síntese técnica
+
+A análise evidencia que interpretar uma mensagem e decidir sobre direitos são tarefas diferentes. A maior dificuldade técnica é definir gabaritos para mensagens ambíguas e distinguir formato correto de conteúdo correto. O próximo aprimoramento é a validação independente com casos novos e alternativas convencionais mais fortes. Esta síntese foi redigida com IA e não é um relato de aprendizado pessoal já confirmado pelo autor.

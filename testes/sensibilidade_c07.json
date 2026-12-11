@@ -1,0 +1,26 @@
+[
+  {
+    "versao": "convencional",
+    "original": 15,
+    "alternativo": 14,
+    "total": 20
+  },
+  {
+    "versao": "v1",
+    "original": 17,
+    "alternativo": 18,
+    "total": 20
+  },
+  {
+    "versao": "v2",
+    "original": 18,
+    "alternativo": 19,
+    "total": 20
+  },
+  {
+    "versao": "v3",
+    "original": 19,
+    "alternativo": 20,
+    "total": 20
+  }
+]

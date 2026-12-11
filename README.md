@@ -7,9 +7,9 @@ Uma instituição de ensino digital recebe milhares de mensagens mensais. O obje
 
 O [memorando técnico](MEMORANDO_TECNICO.md) reúne a análise e as conclusões.
 
-## Nível Intermediário
+## Nível Avançado
 
-Inclui o Básico e acrescenta V2/V3, critérios e 20 casos comparativos.
+Consolida a análise, os experimentos, a LGPD, a viabilidade econômica e as recomendações. A conclusão é investigar classificação supervisionada, preferir regras e FAQ em tarefas determinísticas e manter decisões de alto impacto humanas. Não autorizar piloto com estudantes reais sem validação e governança.
 
 - `testes/`: prompts, casos, respostas e resultados do avaliador.
 - `scripts/`: comparador convencional, avaliador, preparação de entradas e testes unitários.
@@ -26,4 +26,6 @@ python scripts/preparar.py v3 C07
 
 Esses comandos recalculam as métricas, verificam o código e mostram o prompt sem gabarito; não executam um LLM. Para uma rodada independente, siga o protocolo no memorando. As 63 respostas registradas foram produzidas em contexto compartilhado com conhecimento dos critérios.
 
-Tags previstas: `p1-basico` e `p1-intermediario`.
+Tags previstas: `p1-basico`, `p1-intermediario` e `p1-avancado`.
+
+Vídeo: link a incluir após gravação pelo autor.
