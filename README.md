@@ -28,4 +28,4 @@ Esses comandos recalculam as métricas, verificam o código e mostram o prompt s
 
 Tags previstas: `p1-basico`, `p1-intermediario` e `p1-avancado`.
 
-Vídeo: link a incluir após gravação pelo autor.
+Vídeo: https://youtu.be/aW8rtGNUpA4
